@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Play Port</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+        }
+
+        body[lang="si"] { font-family: 'Iskoola Pota', 'Nirmala UI', 'Segoe UI', sans-serif; }
+        body[lang="ta"] { font-family: 'Latha', 'Nirmala UI', 'Segoe UI', sans-serif; }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+        }
+
+        .lang-switcher {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 25px;
+            flex-wrap: wrap;
+        }
+
+        .lang-btn {
+            background: white;
+            border: 2px solid #667eea;
+            color: #667eea;
+            padding: 10px 22px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-size: 0.95em;
+            font-weight: 600;
+            transition: all 0.25s ease;
+        }
+
+        .lang-btn:hover {
+            background: #f0f2ff;
+            transform: translateY(-1px);
+        }
+
+        .lang-btn.active {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-color: transparent;
+            box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+        }
+
+        .header {
+            text-align: center;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        .header h1 {
+            color: #667eea;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .company-info {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            border-left: 4px solid #667eea;
+        }
+
+        .company-info p {
+            margin: 8px 0;
+            font-size: 0.95em;
+        }
+
+        .company-info strong {
+            color: #667eea;
+        }
+
+        .section {
+            margin-bottom: 30px;
+        }
+
+        .section h2 {
+            color: #764ba2;
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e9ecef;
+        }
+
+        .section p {
+            margin-bottom: 12px;
+            text-align: justify;
+        }
+
+        .section ul {
+            margin-left: 25px;
+            margin-bottom: 12px;
+        }
+
+        .section li {
+            margin-bottom: 8px;
+        }
+
+        .highlight-box {
+            background: #e8f4f8;
+            border-left: 4px solid #17a2b8;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+
+        .highlight-box strong {
+            color: #0c5460;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .info-card {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 3px solid #667eea;
+        }
+
+        .info-card h3 {
+            color: #667eea;
+            font-size: 1.1em;
+            margin-bottom: 8px;
+        }
+
+        .info-card p {
+            font-size: 0.9em;
+            color: #555;
+            text-align: left;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 2px solid #e9ecef;
+            color: #6c757d;
+            font-size: 0.9em;
+        }
+
+        .effective-date {
+            background: #667eea;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+
+        .contact-box {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 8px;
+            margin-top: 30px;
+            text-align: center;
+        }
+
+        .contact-box h3 { margin-bottom: 15px; }
+        .contact-box p { margin: 5px 0; }
+        .contact-box a { color: #fff; text-decoration: underline; }
+
+        .lang-content { display: none; }
+        .lang-content.active { display: block; }
+
+        @media (max-width: 768px) {
+            .container { padding: 20px; }
+            .header h1 { font-size: 1.8em; }
+            .section h2 { font-size: 1.3em; }
+            .info-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body lang="en">
+    <div class="container">
+
+        <div class="lang-switcher">
+            <button class="lang-btn active" data-lang="en">English</button>
+            <button class="lang-btn" data-lang="si">සිංහල</button>
+            <button class="lang-btn" data-lang="ta">தமிழ்</button>
+        </div>
+
+        <!-- ============================== ENGLISH ============================== -->
+        <div class="lang-content active" id="content-en">
+            <div class="header">
+                <h1>Privacy Policy</h1>
+                <div class="effective-date">Effective Date: 1st November 2025</div>
+            </div>
+
+            <div class="company-info">
+                <p><strong>Company:</strong> Play Port (Private) Limited</p>
+                <p><strong>Address:</strong> 5th Floor, Tower 03, AVIC Astoria, 418 R.A. De Silva Mawatha, Colombo 03, Sri Lanka</p>
+                <p><strong>Email:</strong> info@playport.lk</p>
+                <p><strong>Telephone:</strong> +94 76 779 9646</p>
+                <p><strong>Website:</strong> <a href="http://www.playport.lk" style="color: #667eea;">www.playport.lk</a></p>
+            </div>
+
+            <div class="section">
+                <h2>1. Purpose of this Policy</h2>
+                <p>This Privacy Policy explains how Play Port (Private) Limited ("the Company", "we", "us", "our") collects, uses, discloses, and protects your personal data when you access or use our website, mobile app, or related services ("Platform").</p>
+                <div class="highlight-box">
+                    <p><strong>Our Commitment:</strong> We are committed to protecting your privacy and ensuring compliance with the Personal Data Protection Act, No. 9 of 2022 of Sri Lanka.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>2. Information We Collect</h2>
+                <p>We collect the following types of information when you use our Platform:</p>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h3>Personal Information</h3>
+                        <p>Name, contact details, identification documents, and payment information</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>Technical Information</h3>
+                        <p>IP address, browser type, device information, location data, and cookies</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>3. Purpose of Processing Personal Data</h2>
+                <p>We process your data for the following purposes:</p>
+                <ul>
+                    <li><strong>Account Creation:</strong> To set up and manage your user account</li>
+                    <li><strong>Verification:</strong> To verify your identity and age eligibility</li>
+                    <li><strong>Transactions:</strong> To process deposits, withdrawals, and gaming activities</li>
+                    <li><strong>Legal Compliance:</strong> To comply with regulatory requirements and legal obligations</li>
+                    <li><strong>Fraud Prevention:</strong> To detect and prevent fraudulent activities and ensure platform security</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>4. Legal Basis for Processing</h2>
+                <p>We process your personal data based on one or more of the following legal grounds:</p>
+                <ul>
+                    <li><strong>Consent:</strong> You have given clear consent for us to process your data</li>
+                    <li><strong>Contract Performance:</strong> Processing is necessary to fulfill our contractual obligations to you</li>
+                    <li><strong>Legal Obligations:</strong> We are required by law to process your data</li>
+                    <li><strong>Legitimate Interests:</strong> Processing is necessary for our legitimate business interests, provided your rights are not overridden</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>5. Disclosure of Information</h2>
+                <p>We may share your personal data only in the following circumstances:</p>
+                <ul>
+                    <li><strong>Regulatory Authorities:</strong> With government agencies and regulators as required by law</li>
+                    <li><strong>Service Providers:</strong> With trusted third-party service providers who assist in operating our Platform (e.g., payment processors, IT services)</li>
+                    <li><strong>Legal Requirements:</strong> When required by court order or legal process</li>
+                </ul>
+                <div class="highlight-box">
+                    <p><strong>Important:</strong> We do not sell, trade, or rent your personal data to third parties for their marketing purposes.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>6. Data Retention</h2>
+                <p>We retain your personal data only for as long as necessary to fulfill the purposes outlined in this Policy:</p>
+                <ul>
+                    <li><strong>Financial Records:</strong> Minimum of 7 years as required by Sri Lankan law</li>
+                    <li><strong>Account Information:</strong> For the duration of your active account and a reasonable period thereafter</li>
+                    <li><strong>Other Data:</strong> As required for legal, regulatory, or business purposes</li>
+                </ul>
+                <p>Once the retention period expires, we securely delete or anonymize your personal data.</p>
+            </div>
+
+            <div class="section">
+                <h2>7. Data Security</h2>
+                <p>We implement industry-standard security measures to protect your personal data:</p>
+                <ul>
+                    <li><strong>Encryption:</strong> All sensitive data is encrypted during transmission and storage</li>
+                    <li><strong>Access Controls:</strong> Restricted access to personal data on a need-to-know basis</li>
+                    <li><strong>Regular Audits:</strong> Periodic security assessments and vulnerability testing</li>
+                    <li><strong>Staff Training:</strong> Regular training for employees on data protection practices</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>8. Your Rights</h2>
+                <p>Under Sri Lankan data protection law, you have the following rights:</p>
+                <ul>
+                    <li><strong>Right to Access:</strong> Request a copy of the personal data we hold about you</li>
+                    <li><strong>Right to Correction:</strong> Request correction of inaccurate or incomplete data</li>
+                    <li><strong>Right to Erasure:</strong> Request deletion of your personal data (subject to legal obligations)</li>
+                    <li><strong>Right to Object:</strong> Object to processing of your data for certain purposes</li>
+                    <li><strong>Right to Restrict Processing:</strong> Request limitation on how we use your data</li>
+                    <li><strong>Right to Data Portability:</strong> Receive your data in a structured, commonly used format</li>
+                </ul>
+                <p>To exercise any of these rights, please contact us at <strong>info@playport.lk</strong></p>
+            </div>
+
+            <div class="section">
+                <h2>9. Cookies and Tracking</h2>
+                <p>Our Platform uses cookies and similar tracking technologies to:</p>
+                <ul>
+                    <li>Improve your user experience and remember your preferences</li>
+                    <li>Track website performance and analyze user behavior</li>
+                    <li>Deliver personalized content and advertisements</li>
+                    <li>Ensure platform security and prevent fraud</li>
+                </ul>
+                <p>You can disable cookies through your browser settings, though this may affect certain Platform features.</p>
+            </div>
+
+            <div class="section">
+                <h2>10. Cross-Border Data Transfer</h2>
+                <p>Your personal data may be stored or processed outside Sri Lanka by our service providers. In such cases, we ensure:</p>
+                <ul>
+                    <li>Adequate security safeguards are in place</li>
+                    <li>Data protection standards equivalent to Sri Lankan law are maintained</li>
+                    <li>Appropriate contractual agreements are established with service providers</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>11. Marketing Communications</h2>
+                <p>We may send you promotional materials, updates, and offers about our services, but only with your explicit consent.</p>
+                <p>You can unsubscribe from marketing communications at any time by:</p>
+                <ul>
+                    <li>Clicking the "unsubscribe" link in any promotional email</li>
+                    <li>Contacting us at info@playport.lk</li>
+                    <li>Updating your communication preferences in your account settings</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>12. Minors' Privacy</h2>
+                <p>Our services are strictly for users aged 18 years and above. We do not knowingly collect personal data from minors.</p>
+                <p>If we discover that we have inadvertently collected data from a person under 18, we will immediately delete such information from our systems.</p>
+            </div>
+
+            <div class="section">
+                <h2>13. Updates to Policy</h2>
+                <p>We reserve the right to update or modify this Privacy Policy at any time to reflect changes in our practices, legal requirements, or business needs.</p>
+                <ul>
+                    <li>Any changes will be posted on this page with an updated effective date</li>
+                    <li>Continued use of the Platform after changes are posted constitutes acceptance of the revised Policy</li>
+                    <li>For significant changes, we may notify you via email or prominent notice on the Platform</li>
+                </ul>
+            </div>
+
+            <div class="contact-box">
+                <h3>14. Contact Us</h3>
+                <p>If you have any questions, concerns, or complaints regarding this Privacy Policy or our data practices, please contact our Data Protection Officer:</p>
+                <p><strong>Email:</strong> <a href="mailto:info@playport.lk">info@playport.lk</a></p>
+                <p><strong>Telephone:</strong> +94 76 779 9646</p>
+                <p><strong>Address:</strong> 5th Floor, Tower 03, AVIC Astoria, 418 R.A. De Silva Mawatha, Colombo 03, Sri Lanka</p>
+            </div>
+
+            <div class="footer">
+                <p>&copy; 2025 Play Port (Private) Limited. All rights reserved.</p>
+                <p>Committed to protecting your privacy under the Personal Data Protection Act, No. 9 of 2022</p>
+            </div>
+        </div>
+
+        <!-- ============================== SINHALA ============================== -->
+        <div class="lang-content" id="content-si">
+            <div class="header">
+                <h1>රහස්‍යතා ප්‍රතිපත්තිය</h1>
+                <div class="effective-date">බල පැවැත්වෙන දිනය: 2025 නොවැම්බර් 01</div>
+            </div>
+
+            <div class="company-info">
+                <p><strong>සමාගම:</strong> Play Port (Private) Limited</p>
+                <p><strong>ලිපිනය:</strong> 5 වන මහල, ටවර් 03, AVIC ඇස්ටෝරියා, 418 ආර්.ඒ. ද සිල්වා මාවත, කොළඹ 03, ශ්‍රී ලංකාව</p>
+                <p><strong>විද්‍යුත් තැපෑල:</strong> info@playport.lk</p>
+                <p><strong>දුරකථන:</strong> +94 76 779 9646</p>
+                <p><strong>වෙබ් අඩවිය:</strong> <a href="http://www.playport.lk" style="color: #667eea;">www.playport.lk</a></p>
+            </div>
+
+            <div class="section">
+                <h2>1. මෙම ප්‍රතිපත්තියේ අරමුණ</h2>
+                <p>මෙම රහස්‍යතා ප්‍රතිපත්තිය මඟින් ඔබ අපගේ වෙබ් අඩවියට, ජංගම යෙදුමට හෝ අදාළ සේවාවන්ට ("වේදිකාව") ප්‍රවේශ වන විට හෝ භාවිතා කරන විට Play Port (Private) Limited ("සමාගම", "අපි", "අප", "අපගේ") ඔබගේ පෞද්ගලික දත්ත එකතු කරන, භාවිතා කරන, හෙළිදරව් කරන සහ ආරක්ෂා කරන ආකාරය පැහැදිලි කරයි.</p>
+                <div class="highlight-box">
+                    <p><strong>අපගේ කැපවීම:</strong> ඔබගේ රහස්‍යතාව ආරක්ෂා කිරීමට සහ ශ්‍රී ලංකාවේ 2022 අංක 9 දරන පෞද්ගලික දත්ත ආරක්ෂණ පනතට අනුකූල වීමට අපි කැපවී සිටිමු.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>2. අප එකතු කරන තොරතුරු</h2>
+                <p>ඔබ අපගේ වේදිකාව භාවිතා කරන විට අපි පහත දැක්වෙන තොරතුරු වර්ග එකතු කරමු:</p>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h3>පෞද්ගලික තොරතුරු</h3>
+                        <p>නම, සම්බන්ධතා විස්තර, හැඳුනුම්පත් ලේඛන සහ ගෙවීම් තොරතුරු</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>තාක්ෂණික තොරතුරු</h3>
+                        <p>IP ලිපිනය, බ්‍රවුසර වර්ගය, උපාංග තොරතුරු, ස්ථාන දත්ත සහ කුකීස්</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>3. පෞද්ගලික දත්ත සැකසීමේ අරමුණ</h2>
+                <p>අපි ඔබගේ දත්ත පහත දැක්වෙන අරමුණු සඳහා සකසමු:</p>
+                <ul>
+                    <li><strong>ගිණුම් සෑදීම:</strong> ඔබගේ පරිශීලක ගිණුම පිහිටුවීමට සහ කළමනාකරණය කිරීමට</li>
+                    <li><strong>සත්‍යාපනය:</strong> ඔබගේ අනන්‍යතාවය සහ වයස් සුදුසුකම සත්‍යාපනය කිරීමට</li>
+                    <li><strong>ගනුදෙනු:</strong> තැන්පතු, මුදල් ආපසු ගැනීම් සහ ක්‍රීඩා කටයුතු සැකසීමට</li>
+                    <li><strong>නෛතික අනුකූලතාව:</strong> නියාමන අවශ්‍යතා සහ නෛතික බැඳීම් සපුරාලීමට</li>
+                    <li><strong>වංචා වැළැක්වීම:</strong> වංචනික ක්‍රියාකාරකම් හඳුනා ගැනීමට, වැළැක්වීමට සහ වේදිකාවේ ආරක්ෂාව සහතික කිරීමට</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>4. සැකසීම සඳහා නෛතික පදනම</h2>
+                <p>අපි ඔබගේ පෞද්ගලික දත්ත පහත දැක්වෙන නෛතික පදනම් එකක් හෝ කිහිපයක් මත සකසමු:</p>
+                <ul>
+                    <li><strong>කැමැත්ත:</strong> ඔබගේ දත්ත සැකසීමට ඔබ පැහැදිලි කැමැත්ත දී ඇත</li>
+                    <li><strong>ගිවිසුම් ඉටුකිරීම:</strong> ඔබට අපගේ ගිවිසුම්ගත බැඳීම් ඉටු කිරීමට සැකසීම අවශ්‍ය වේ</li>
+                    <li><strong>නෛතික බැඳීම්:</strong> ඔබගේ දත්ත සැකසීමට අපට නීතියෙන් අවශ්‍ය වේ</li>
+                    <li><strong>නීත්‍යානුකූල අවශ්‍යතා:</strong> ඔබගේ අයිතිවාසිකම් අහෝසි නොකරන තාක් කල්, අපගේ නීත්‍යානුකූල ව්‍යාපාරික අවශ්‍යතා සඳහා සැකසීම අවශ්‍ය වේ</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>5. තොරතුරු හෙළිදරව් කිරීම</h2>
+                <p>අපි ඔබගේ පෞද්ගලික දත්ත පහත දැක්වෙන තත්ත්වයන් යටතේ පමණක් බෙදා ගත හැකිය:</p>
+                <ul>
+                    <li><strong>නියාමන අධිකාරීන්:</strong> නීතියෙන් අවශ්‍ය පරිදි රජයේ ආයතන සහ නියාමකයින් සමඟ</li>
+                    <li><strong>සේවා සැපයුම්කරුවන්:</strong> අපගේ වේදිකාව ක්‍රියාත්මක කිරීමට සහාය වන විශ්වාසදායී තෙවන පාර්ශවීය සේවා සැපයුම්කරුවන් සමඟ (උදා: ගෙවීම් සැකසුම්කරුවන්, තොරතුරු තාක්ෂණ සේවා)</li>
+                    <li><strong>නෛතික අවශ්‍යතා:</strong> උසාවි නියෝග හෝ නෛතික ක්‍රියාවලියක් මඟින් අවශ්‍ය වූ විට</li>
+                </ul>
+                <div class="highlight-box">
+                    <p><strong>වැදගත්:</strong> අපි තෙවන පාර්ශවයන්ට ඔවුන්ගේ අලෙවිකරණ අරමුණු සඳහා ඔබගේ පෞද්ගලික දත්ත විකුණන්නේ, හුවමාරු කරන්නේ හෝ බදු දෙන්නේ නැත.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>6. දත්ත රඳවා ගැනීම</h2>
+                <p>මෙම ප්‍රතිපත්තියේ දක්වා ඇති අරමුණු ඉටු කිරීමට අවශ්‍ය කාලය සඳහා පමණක් අපි ඔබගේ පෞද්ගලික දත්ත රඳවා තබා ගනිමු:</p>
+                <ul>
+                    <li><strong>මූල්‍ය වාර්තා:</strong> ශ්‍රී ලංකා නීතියට අනුව අවම වශයෙන් වසර 7 ක්</li>
+                    <li><strong>ගිණුම් තොරතුරු:</strong> ඔබගේ සක්‍රීය ගිණුමේ කාලසීමාව සහ ඉන් පසු සාධාරණ කාල සීමාවක්</li>
+                    <li><strong>අනෙකුත් දත්ත:</strong> නෛතික, නියාමන හෝ ව්‍යාපාරික අරමුණු සඳහා අවශ්‍ය පරිදි</li>
+                </ul>
+                <p>රඳවා තබා ගැනීමේ කාලය අවසන් වූ පසු, අපි ඔබගේ පෞද්ගලික දත්ත ආරක්ෂිතව මකා දමන හෝ අනන්‍ය නොවන තත්ත්වයට පත් කරන්නෙමු.</p>
+            </div>
+
+            <div class="section">
+                <h2>7. දත්ත ආරක්ෂාව</h2>
+                <p>ඔබගේ පෞද්ගලික දත්ත ආරක්ෂා කිරීම සඳහා අපි කර්මාන්ත ප්‍රමිතියට අනුකූල ආරක්ෂණ පියවර ක්‍රියාත්මක කරමු:</p>
+                <ul>
+                    <li><strong>සංකේතනය:</strong> සියලුම සංවේදී දත්ත සම්ප්‍රේෂණයේදී සහ ගබඩා කිරීමේදී සංකේතනය කරනු ලැබේ</li>
+                    <li><strong>ප්‍රවේශ පාලන:</strong> දැන ගත යුතු පදනමක් මත පෞද්ගලික දත්තවලට සීමා කළ ප්‍රවේශය</li>
+                    <li><strong>නිතිපතා විගණන:</strong> කාලානුරූපී ආරක්ෂණ ඇගයීම් සහ අවදානම් පරීක්ෂාව</li>
+                    <li><strong>කාර්ය මණ්ඩල පුහුණුව:</strong> දත්ත ආරක්ෂණ පිළිවෙත් පිළිබඳ සේවකයින් සඳහා නිතිපතා පුහුණුව</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>8. ඔබේ අයිතිවාසිකම්</h2>
+                <p>ශ්‍රී ලංකා දත්ත ආරක්ෂණ නීතිය යටතේ, ඔබට පහත දැක්වෙන අයිතිවාසිකම් ඇත:</p>
+                <ul>
+                    <li><strong>ප්‍රවේශ වීමේ අයිතිය:</strong> ඔබ පිළිබඳව අප සතුව ඇති පෞද්ගලික දත්තවල පිටපතක් ඉල්ලා සිටීම</li>
+                    <li><strong>නිවැරදි කිරීමේ අයිතිය:</strong> සාවද්‍ය හෝ අසම්පූර්ණ දත්ත නිවැරදි කිරීම ඉල්ලීම</li>
+                    <li><strong>මැකීමේ අයිතිය:</strong> ඔබගේ පෞද්ගලික දත්ත මැකීම ඉල්ලීම (නෛතික බැඳීම්වලට යටත්ව)</li>
+                    <li><strong>විරෝධතා අයිතිය:</strong> ඇතැම් අරමුණු සඳහා ඔබගේ දත්ත සැකසීමට විරෝධතාව පෑම</li>
+                    <li><strong>සැකසීම සීමා කිරීමේ අයිතිය:</strong> ඔබගේ දත්ත අප භාවිතා කරන ආකාරය සීමා කිරීම ඉල්ලීම</li>
+                    <li><strong>දත්ත ගෙනයාමේ අයිතිය:</strong> ඔබගේ දත්ත ව්‍යුහගත, පොදුවේ භාවිතා වන ආකෘතියකින් ලබා ගැනීම</li>
+                </ul>
+                <p>මෙම අයිතිවාසිකම් ඕනෑම එකක් ක්‍රියාත්මක කිරීමට, කරුණාකර අප හා සම්බන්ධ වන්න: <strong>info@playport.lk</strong></p>
+            </div>
+
+            <div class="section">
+                <h2>9. කුකීස් සහ ලුහුබැඳීම</h2>
+                <p>අපගේ වේදිකාව පහත දැක්වෙන කරුණු සඳහා කුකීස් සහ සමාන ලුහුබැඳීමේ තාක්ෂණයන් භාවිතා කරයි:</p>
+                <ul>
+                    <li>ඔබගේ පරිශීලක අත්දැකීම වැඩිදියුණු කිරීම සහ ඔබගේ මනාපයන් මතක තබා ගැනීම</li>
+                    <li>වෙබ් අඩවියේ කාර්ය සාධනය නිරීක්ෂණය කිරීම සහ පරිශීලක හැසිරීම විශ්ලේෂණය කිරීම</li>
+                    <li>පෞද්ගලීකරණය කළ අන්තර්ගතය සහ දැන්වීම් ලබා දීම</li>
+                    <li>වේදිකා ආරක්ෂාව සහතික කිරීම සහ වංචා වැළැක්වීම</li>
+                </ul>
+                <p>ඔබට ඔබගේ බ්‍රවුසර සැකසුම් හරහා කුකීස් අක්‍රීය කළ හැකි නමුත්, මෙය ඇතැම් වේදිකා විශේෂාංගවලට බලපෑ හැකිය.</p>
+            </div>
+
+            <div class="section">
+                <h2>10. දේශසීමා හරහා දත්ත හුවමාරුව</h2>
+                <p>ඔබගේ පෞද්ගලික දත්ත අපගේ සේවා සැපයුම්කරුවන් විසින් ශ්‍රී ලංකාවෙන් පිටත ගබඩා කිරීමට හෝ සැකසීමට ඉඩ ඇත. එවැනි අවස්ථාවලදී, අපි පහත දේ සහතික කරමු:</p>
+                <ul>
+                    <li>ප්‍රමාණවත් ආරක්ෂණ රැකවරණ පවතින බවට</li>
+                    <li>ශ්‍රී ලංකා නීතියට සමාන දත්ත ආරක්ෂණ ප්‍රමිතීන් පවත්වා ගැනීම</li>
+                    <li>සේවා සැපයුම්කරුවන් සමඟ සුදුසු ගිවිසුම්ගත එකඟතා ස්ථාපිත කිරීම</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>11. අලෙවිකරණ සන්නිවේදනය</h2>
+                <p>අපගේ සේවාවන් පිළිබඳ ප්‍රවර්ධන ද්‍රව්‍ය, යාවත්කාලීන කිරීම් සහ දීමනා අපි ඔබට යැවිය හැකි නමුත්, එය ඔබගේ පැහැදිලි කැමැත්ත ඇතිව පමණි.</p>
+                <p>පහත ක්‍රම මඟින් ඕනෑම අවස්ථාවක ඔබට අලෙවිකරණ සන්නිවේදනවලින් ඉවත් විය හැකිය:</p>
+                <ul>
+                    <li>ඕනෑම ප්‍රවර්ධන විද්‍යුත් තැපැලක ඇති "unsubscribe" සබැඳිය ක්ලික් කිරීම</li>
+                    <li>info@playport.lk හරහා අප හා සම්බන්ධ වීම</li>
+                    <li>ඔබගේ ගිණුම් සැකසුම් තුළ ඔබගේ සන්නිවේදන මනාප යාවත්කාලීන කිරීම</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>12. බාලවයස්කරුවන්ගේ රහස්‍යතාව</h2>
+                <p>අපගේ සේවාවන් වයස අවුරුදු 18 සහ ඊට වැඩි පරිශීලකයින් සඳහා පමණක් වේ. අපි දැනුවත්ව බාලවයස්කරුවන්ගෙන් පෞද්ගලික දත්ත එකතු නොකරමු.</p>
+                <p>අවුරුදු 18 ට අඩු පුද්ගලයෙකුගෙන් අපි අහඹු ලෙස දත්ත එකතු කර ඇති බව සොයා ගත හොත්, අපගේ පද්ධතිවලින් එවැනි තොරතුරු වහාම මකා දමන්නෙමු.</p>
+            </div>
+
+            <div class="section">
+                <h2>13. ප්‍රතිපත්තියට යාවත්කාලීන කිරීම්</h2>
+                <p>අපගේ පිළිවෙත්වල, නෛතික අවශ්‍යතාවල හෝ ව්‍යාපාරික අවශ්‍යතාවල වෙනස්කම් පිළිබිඹු කිරීම සඳහා ඕනෑම අවස්ථාවක මෙම රහස්‍යතා ප්‍රතිපත්තිය යාවත්කාලීන කිරීමට හෝ වෙනස් කිරීමට අපි අයිතිය රඳවා තබා ගනිමු.</p>
+                <ul>
+                    <li>ඕනෑම වෙනස්කමක් යාවත්කාලීන කරන ලද බල පැවැත්වෙන දිනය සමඟ මෙම පිටුවේ පළ කරනු ලැබේ</li>
+                    <li>වෙනස්කම් පළ කිරීමෙන් පසු වේදිකාව දිගටම භාවිතා කිරීම සංශෝධිත ප්‍රතිපත්තිය පිළිගැනීමක් ලෙස සැලකේ</li>
+                    <li>සැලකිය යුතු වෙනස්කම් සඳහා, විද්‍යුත් තැපෑල හරහා හෝ වේදිකාවේ කැපී පෙනෙන දැනුම්දීමක් මඟින් අපි ඔබට දැනුම් දිය හැකිය</li>
+                </ul>
+            </div>
+
+            <div class="contact-box">
+                <h3>14. අප හා සම්බන්ධ වන්න</h3>
+                <p>මෙම රහස්‍යතා ප්‍රතිපත්තිය හෝ අපගේ දත්ත පිළිවෙත් සම්බන්ධයෙන් ඔබට කිසියම් ප්‍රශ්නයක්, ගැටළුවක් හෝ පැමිණිල්ලක් ඇත්නම්, කරුණාකර අපගේ දත්ත ආරක්ෂණ නිලධාරියා හා සම්බන්ධ වන්න:</p>
+                <p><strong>විද්‍යුත් තැපෑල:</strong> <a href="mailto:info@playport.lk">info@playport.lk</a></p>
+                <p><strong>දුරකථන:</strong> +94 76 779 9646</p>
+                <p><strong>ලිපිනය:</strong> 5 වන මහල, ටවර් 03, AVIC ඇස්ටෝරියා, 418 ආර්.ඒ. ද සිල්වා මාවත, කොළඹ 03, ශ්‍රී ලංකාව</p>
+            </div>
+
+            <div class="footer">
+                <p>&copy; 2025 Play Port (Private) Limited. සියලුම හිමිකම් ඇවිරිණි.</p>
+                <p>2022 අංක 9 දරන පෞද්ගලික දත්ත ආරක්ෂණ පනත යටතේ ඔබගේ රහස්‍යතාව ආරක්ෂා කිරීමට කැපවී සිටිමු</p>
+            </div>
+        </div>
+
+        <!-- ============================== TAMIL ============================== -->
+        <div class="lang-content" id="content-ta">
+            <div class="header">
+                <h1>தனியுரிமைக் கொள்கை</h1>
+                <div class="effective-date">நடைமுறைக்கு வரும் தேதி: 2025 நவம்பர் 01</div>
+            </div>
+
+            <div class="company-info">
+                <p><strong>நிறுவனம்:</strong> Play Port (Private) Limited</p>
+                <p><strong>முகவரி:</strong> 5வது மாடி, கோபுரம் 03, AVIC அஸ்டோரியா, 418 ஆர்.ஏ. டி சில்வா மாவத்தை, கொழும்பு 03, இலங்கை</p>
+                <p><strong>மின்னஞ்சல்:</strong> info@playport.lk</p>
+                <p><strong>தொலைபேசி:</strong> +94 76 779 9646</p>
+                <p><strong>இணையதளம்:</strong> <a href="http://www.playport.lk" style="color: #667eea;">www.playport.lk</a></p>
+            </div>
+
+            <div class="section">
+                <h2>1. இந்தக் கொள்கையின் நோக்கம்</h2>
+                <p>நீங்கள் எங்கள் இணையதளம், மொபைல் செயலி அல்லது தொடர்புடைய சேவைகளை ("தளம்") அணுகும்போது அல்லது பயன்படுத்தும்போது Play Port (Private) Limited ("நிறுவனம்", "நாங்கள்", "எங்கள்") உங்கள் தனிப்பட்ட தரவை எவ்வாறு சேகரிக்கிறது, பயன்படுத்துகிறது, வெளியிடுகிறது மற்றும் பாதுகாக்கிறது என்பதை இந்தத் தனியுரிமைக் கொள்கை விளக்குகிறது.</p>
+                <div class="highlight-box">
+                    <p><strong>எங்கள் உறுதிமொழி:</strong> உங்கள் தனியுரிமையைப் பாதுகாப்பதிலும், இலங்கையின் 2022ஆம் ஆண்டின் 9ஆம் இலக்க தனிப்பட்ட தரவுப் பாதுகாப்புச் சட்டத்துக்கு இணங்குவதிலும் நாங்கள் உறுதியாக உள்ளோம்.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>2. நாங்கள் சேகரிக்கும் தகவல்</h2>
+                <p>நீங்கள் எங்கள் தளத்தைப் பயன்படுத்தும்போது பின்வரும் வகையான தகவல்களை நாங்கள் சேகரிக்கிறோம்:</p>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h3>தனிப்பட்ட தகவல்</h3>
+                        <p>பெயர், தொடர்பு விவரங்கள், அடையாள ஆவணங்கள் மற்றும் கட்டண தகவல்</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>தொழில்நுட்பத் தகவல்</h3>
+                        <p>IP முகவரி, உலாவி வகை, சாதன தகவல், இருப்பிட தரவு மற்றும் குக்கீகள்</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>3. தனிப்பட்ட தரவைச் செயலாக்குவதன் நோக்கம்</h2>
+                <p>பின்வரும் நோக்கங்களுக்காக உங்கள் தரவை நாங்கள் செயலாக்குகிறோம்:</p>
+                <ul>
+                    <li><strong>கணக்கு உருவாக்கம்:</strong> உங்கள் பயனர் கணக்கை அமைத்து நிர்வகிக்க</li>
+                    <li><strong>சரிபார்ப்பு:</strong> உங்கள் அடையாளம் மற்றும் வயது தகுதியை சரிபார்க்க</li>
+                    <li><strong>பரிவர்த்தனைகள்:</strong> வைப்புகள், திரும்பப் பெறுதல்கள் மற்றும் கேமிங் நடவடிக்கைகளைச் செயலாக்க</li>
+                    <li><strong>சட்ட இணக்கம்:</strong> ஒழுங்குமுறை தேவைகள் மற்றும் சட்டக் கடமைகளுக்கு இணங்க</li>
+                    <li><strong>மோசடி தடுப்பு:</strong> மோசடியான நடவடிக்கைகளைக் கண்டறிந்து தடுக்கவும், தளப் பாதுகாப்பை உறுதிப்படுத்தவும்</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>4. செயலாக்கத்திற்கான சட்ட அடிப்படை</h2>
+                <p>பின்வரும் சட்ட அடிப்படைகளில் ஒன்று அல்லது அதற்கு மேற்பட்டவற்றின் அடிப்படையில் உங்கள் தனிப்பட்ட தரவை நாங்கள் செயலாக்குகிறோம்:</p>
+                <ul>
+                    <li><strong>ஒப்புதல்:</strong> உங்கள் தரவைச் செயலாக்க நீங்கள் தெளிவான ஒப்புதலை வழங்கியுள்ளீர்கள்</li>
+                    <li><strong>ஒப்பந்த நிறைவேற்றம்:</strong> உங்களுக்கான எங்கள் ஒப்பந்தக் கடமைகளை நிறைவேற்றச் செயலாக்கம் அவசியம்</li>
+                    <li><strong>சட்டக் கடமைகள்:</strong> உங்கள் தரவைச் செயலாக்க சட்டப்படி நாங்கள் கட்டாயப்படுத்தப்படுகிறோம்</li>
+                    <li><strong>நியாயமான நலன்கள்:</strong> உங்கள் உரிமைகள் மீறப்படாத வரையில், எங்கள் நியாயமான வணிக நலன்களுக்காகச் செயலாக்கம் அவசியம்</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>5. தகவல் வெளியீடு</h2>
+                <p>பின்வரும் சூழ்நிலைகளில் மட்டுமே உங்கள் தனிப்பட்ட தரவை நாங்கள் பகிர்ந்து கொள்ளலாம்:</p>
+                <ul>
+                    <li><strong>ஒழுங்குமுறை அதிகாரிகள்:</strong> சட்டப்படி தேவைப்படும்போது அரசாங்க நிறுவனங்கள் மற்றும் ஒழுங்குமுறையாளர்களுடன்</li>
+                    <li><strong>சேவை வழங்குநர்கள்:</strong> எங்கள் தளத்தை இயக்க உதவும் நம்பகமான மூன்றாம் தரப்பு சேவை வழங்குநர்களுடன் (எ.கா., கட்டணச் செயலிகள், தகவல் தொழில்நுட்ப சேவைகள்)</li>
+                    <li><strong>சட்டத் தேவைகள்:</strong> நீதிமன்ற ஆணை அல்லது சட்ட நடைமுறையால் தேவைப்படும்போது</li>
+                </ul>
+                <div class="highlight-box">
+                    <p><strong>முக்கியமானது:</strong> மூன்றாம் தரப்பினரின் சந்தைப்படுத்தல் நோக்கங்களுக்காக உங்கள் தனிப்பட்ட தரவை நாங்கள் விற்கவோ, பரிமாற்றம் செய்யவோ, வாடகைக்கு விடவோ மாட்டோம்.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>6. தரவுத் தக்கவைப்பு</h2>
+                <p>இந்தக் கொள்கையில் கோடிட்டுக் காட்டப்பட்டுள்ள நோக்கங்களை நிறைவேற்றத் தேவையான வரை மட்டுமே உங்கள் தனிப்பட்ட தரவை நாங்கள் தக்கவைத்துக் கொள்கிறோம்:</p>
+                <ul>
+                    <li><strong>நிதிப் பதிவுகள்:</strong> இலங்கைச் சட்டத்தின்படி குறைந்தபட்சம் 7 ஆண்டுகள்</li>
+                    <li><strong>கணக்குத் தகவல்:</strong> உங்கள் செயலில் உள்ள கணக்கின் காலம் மற்றும் அதற்குப் பிறகு நியாயமான காலம்</li>
+                    <li><strong>பிற தரவு:</strong> சட்ட, ஒழுங்குமுறை அல்லது வணிக நோக்கங்களுக்காகத் தேவைப்படும் வரை</li>
+                </ul>
+                <p>தக்கவைப்புக் காலம் முடிந்தவுடன், உங்கள் தனிப்பட்ட தரவை நாங்கள் பாதுகாப்பாக நீக்குவோம் அல்லது அடையாளம் தெரியாதவாறு செய்வோம்.</p>
+            </div>
+
+            <div class="section">
+                <h2>7. தரவுப் பாதுகாப்பு</h2>
+                <p>உங்கள் தனிப்பட்ட தரவைப் பாதுகாக்க தொழில்துறை-தர பாதுகாப்பு நடவடிக்கைகளை நாங்கள் செயல்படுத்துகிறோம்:</p>
+                <ul>
+                    <li><strong>குறியாக்கம்:</strong> அனைத்து உணர்திறன் கொண்ட தரவும் பரிமாற்றம் மற்றும் சேமிப்பின் போது குறியாக்கம் செய்யப்படுகிறது</li>
+                    <li><strong>அணுகல் கட்டுப்பாடுகள்:</strong> தெரிய வேண்டிய அடிப்படையில் தனிப்பட்ட தரவுக்கான வரையறுக்கப்பட்ட அணுகல்</li>
+                    <li><strong>வழக்கமான தணிக்கைகள்:</strong> கால அடிப்படையிலான பாதுகாப்பு மதிப்பீடுகள் மற்றும் பாதிப்புப் பரிசோதனை</li>
+                    <li><strong>ஊழியர் பயிற்சி:</strong> தரவுப் பாதுகாப்பு நடைமுறைகள் குறித்து ஊழியர்களுக்கு வழக்கமான பயிற்சி</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>8. உங்கள் உரிமைகள்</h2>
+                <p>இலங்கைத் தரவுப் பாதுகாப்புச் சட்டத்தின் கீழ், உங்களுக்குப் பின்வரும் உரிமைகள் உள்ளன:</p>
+                <ul>
+                    <li><strong>அணுகல் உரிமை:</strong> உங்களைப் பற்றி நாங்கள் வைத்திருக்கும் தனிப்பட்ட தரவின் நகலைக் கோர</li>
+                    <li><strong>திருத்த உரிமை:</strong> துல்லியமற்ற அல்லது முழுமையற்ற தரவைத் திருத்தக் கோர</li>
+                    <li><strong>அழித்தல் உரிமை:</strong> உங்கள் தனிப்பட்ட தரவை நீக்கக் கோர (சட்டக் கடமைகளுக்கு உட்பட்டு)</li>
+                    <li><strong>எதிர்ப்பு உரிமை:</strong> சில நோக்கங்களுக்காக உங்கள் தரவைச் செயலாக்குவதை எதிர்க்க</li>
+                    <li><strong>செயலாக்கத்தைக் கட்டுப்படுத்தும் உரிமை:</strong> உங்கள் தரவை நாங்கள் எவ்வாறு பயன்படுத்துகிறோம் என்பதைக் கட்டுப்படுத்தக் கோர</li>
+                    <li><strong>தரவு பெயர்வுத் திறன் உரிமை:</strong> உங்கள் தரவை கட்டமைக்கப்பட்ட, பொதுவாகப் பயன்படுத்தப்படும் வடிவத்தில் பெற</li>
+                </ul>
+                <p>இந்த உரிமைகளில் ஏதேனும் ஒன்றைப் பயன்படுத்த, <strong>info@playport.lk</strong> மூலம் எங்களைத் தொடர்பு கொள்ளவும்</p>
+            </div>
+
+            <div class="section">
+                <h2>9. குக்கீகள் மற்றும் கண்காணிப்பு</h2>
+                <p>எங்கள் தளம் பின்வரும் நோக்கங்களுக்காகக் குக்கீகள் மற்றும் ஒத்த கண்காணிப்புத் தொழில்நுட்பங்களைப் பயன்படுத்துகிறது:</p>
+                <ul>
+                    <li>உங்கள் பயனர் அனுபவத்தை மேம்படுத்தவும், உங்கள் விருப்பங்களை நினைவில் கொள்ளவும்</li>
+                    <li>இணையதளச் செயல்திறனைக் கண்காணித்து பயனர் நடத்தையை பகுப்பாய்வு செய்ய</li>
+                    <li>தனிப்பயனாக்கப்பட்ட உள்ளடக்கம் மற்றும் விளம்பரங்களை வழங்க</li>
+                    <li>தளப் பாதுகாப்பை உறுதிப்படுத்தவும், மோசடியைத் தடுக்கவும்</li>
+                </ul>
+                <p>உங்கள் உலாவி அமைப்புகள் மூலம் குக்கீகளை முடக்கலாம், இருப்பினும் இது சில தள அம்சங்களைப் பாதிக்கலாம்.</p>
+            </div>
+
+            <div class="section">
+                <h2>10. எல்லை தாண்டிய தரவுப் பரிமாற்றம்</h2>
+                <p>உங்கள் தனிப்பட்ட தரவு எங்கள் சேவை வழங்குநர்களால் இலங்கைக்கு வெளியே சேமிக்கப்படலாம் அல்லது செயலாக்கப்படலாம். அத்தகைய சந்தர்ப்பங்களில், பின்வருவனவற்றை நாங்கள் உறுதி செய்கிறோம்:</p>
+                <ul>
+                    <li>போதுமான பாதுகாப்புப் பாதுகாப்புகள் உள்ளன</li>
+                    <li>இலங்கைச் சட்டத்திற்குச் சமமான தரவுப் பாதுகாப்புத் தரநிலைகள் பராமரிக்கப்படுகின்றன</li>
+                    <li>சேவை வழங்குநர்களுடன் பொருத்தமான ஒப்பந்த உடன்படிக்கைகள் நிறுவப்படுகின்றன</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>11. சந்தைப்படுத்தல் தொடர்புகள்</h2>
+                <p>எங்கள் சேவைகள் பற்றிய விளம்பரப் பொருட்கள், புதுப்பிப்புகள் மற்றும் சலுகைகளை நாங்கள் உங்களுக்கு அனுப்பலாம், ஆனால் உங்கள் வெளிப்படையான ஒப்புதலுடன் மட்டுமே.</p>
+                <p>பின்வரும் வழிகளில் எப்போது வேண்டுமானாலும் சந்தைப்படுத்தல் தொடர்புகளிலிருந்து குழுவிலகலாம்:</p>
+                <ul>
+                    <li>எந்தவொரு விளம்பர மின்னஞ்சலிலும் உள்ள "unsubscribe" இணைப்பைக் கிளிக் செய்வதன் மூலம்</li>
+                    <li>info@playport.lk இல் எங்களைத் தொடர்பு கொள்வதன் மூலம்</li>
+                    <li>உங்கள் கணக்கு அமைப்புகளில் உங்கள் தொடர்பு விருப்பங்களைப் புதுப்பிப்பதன் மூலம்</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>12. சிறார்களின் தனியுரிமை</h2>
+                <p>எங்கள் சேவைகள் 18 வயது மற்றும் அதற்கு மேற்பட்ட பயனர்களுக்கு மட்டுமே. சிறார்களிடமிருந்து நாங்கள் அறிந்தே தனிப்பட்ட தரவைச் சேகரிப்பதில்லை.</p>
+                <p>18 வயதுக்குட்பட்ட நபரிடமிருந்து தற்செயலாக நாங்கள் தரவைச் சேகரித்துள்ளோம் என்பதை நாங்கள் கண்டறிந்தால், அத்தகைய தகவலை எங்கள் அமைப்புகளிலிருந்து உடனடியாக நீக்குவோம்.</p>
+            </div>
+
+            <div class="section">
+                <h2>13. கொள்கைக்கான புதுப்பிப்புகள்</h2>
+                <p>எங்கள் நடைமுறைகள், சட்டத் தேவைகள் அல்லது வணிகத் தேவைகளில் ஏற்படும் மாற்றங்களை பிரதிபலிக்க, எந்த நேரத்திலும் இந்தத் தனியுரிமைக் கொள்கையைப் புதுப்பிக்க அல்லது மாற்றியமைக்கும் உரிமையை நாங்கள் கொண்டுள்ளோம்.</p>
+                <ul>
+                    <li>எந்த மாற்றங்களும் புதுப்பிக்கப்பட்ட நடைமுறைக்கு வரும் தேதியுடன் இந்தப் பக்கத்தில் இடப்படும்</li>
+                    <li>மாற்றங்கள் இடப்பட்ட பிறகு தளத்தைத் தொடர்ந்து பயன்படுத்துவது திருத்தப்பட்ட கொள்கையை ஏற்றுக்கொள்வதாகும்</li>
+                    <li>குறிப்பிடத்தக்க மாற்றங்களுக்கு, மின்னஞ்சல் மூலம் அல்லது தளத்தில் முக்கியமான அறிவிப்பு மூலம் நாங்கள் உங்களுக்கு அறிவிக்கலாம்</li>
+                </ul>
+            </div>
+
+            <div class="contact-box">
+                <h3>14. எங்களைத் தொடர்பு கொள்ள</h3>
+                <p>இந்தத் தனியுரிமைக் கொள்கை அல்லது எங்கள் தரவு நடைமுறைகள் தொடர்பாக உங்களுக்கு ஏதேனும் கேள்விகள், கவலைகள் அல்லது புகார்கள் இருந்தால், எங்கள் தரவுப் பாதுகாப்பு அதிகாரியைத் தொடர்பு கொள்ளவும்:</p>
+                <p><strong>மின்னஞ்சல்:</strong> <a href="mailto:info@playport.lk">info@playport.lk</a></p>
+                <p><strong>தொலைபேசி:</strong> +94 76 779 9646</p>
+                <p><strong>முகவரி:</strong> 5வது மாடி, கோபுரம் 03, AVIC அஸ்டோரியா, 418 ஆர்.ஏ. டி சில்வா மாவத்தை, கொழும்பு 03, இலங்கை</p>
+            </div>
+
+            <div class="footer">
+                <p>&copy; 2025 Play Port (Private) Limited. அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை.</p>
+                <p>2022ஆம் ஆண்டின் 9ஆம் இலக்க தனிப்பட்ட தரவுப் பாதுகாப்புச் சட்டத்தின் கீழ் உங்கள் தனியுரிமையைப் பாதுகாக்க உறுதிபூண்டுள்ளோம்</p>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        const buttons = document.querySelectorAll('.lang-btn');
+        const contents = document.querySelectorAll('.lang-content');
+        const body = document.body;
+
+        buttons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const lang = btn.dataset.lang;
+
+                buttons.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                contents.forEach(c => c.classList.remove('active'));
+                document.getElementById('content-' + lang).classList.add('active');
+
+                body.setAttribute('lang', lang);
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+        });
+    </script>
+</body>
+</html>
